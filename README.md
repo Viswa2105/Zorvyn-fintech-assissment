@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Finance Dashboard (Frontend)
 
 A frontend-only finance dashboard built with React + Vite, featuring:
@@ -16,3 +17,6 @@ A frontend-only finance dashboard built with React + Vite, featuring:
 Install dependencies:
 
 npm install
+=======
+# Zorvyn-fintech-assissment
+>>>>>>> d2e408fc97f80676388b251a759f4c25b394bfbe
